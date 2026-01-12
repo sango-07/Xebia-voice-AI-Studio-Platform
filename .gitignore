@@ -1,0 +1,103 @@
+# Python
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Environment files (CRITICAL - NEVER COMMIT)
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+
+# Database files (contain user data)
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+xebia_voice_ai.db
+
+# ChromaDB (contains embeddings and user documents)
+chroma_db/
+*.chroma
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.cursor/
+
+# Logs (may contain sensitive info)
+*.log
+logs/
+*.log.*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Next.js
+.next/
+out/
+build/
+dist/
+.vercel
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+coverage/
+
+# Temporary files
+*.tmp
+*.temp
+.pids
+*.pid
+*.seed
+
+# LiveKit
+livekit-server-data/
+
+# Uploaded documents (may contain sensitive info)
+uploads/
+documents/
+
+# Backup files
+*.backup
+*.bak
+*.old
+
+# Python distribution
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Migration scripts (temporary)
+add_*.py
+migrate_*.py
+test_*.py
+
+# Sensitive documentation (remove from public repo)
+*_PRIVATE.md
+INTERNAL_*.md
